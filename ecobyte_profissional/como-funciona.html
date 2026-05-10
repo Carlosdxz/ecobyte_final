@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Como Funciona - EcoByte</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#eef3f2;
+color:#1c1c1c;
+}
+
+/* NAVBAR CORRIGIDA */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Centraliza verticalmente todos os itens */
+  padding: 15px 60px;  /* Reduzi um pouco para não ficar gigante */
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  position: sticky;    /* Opcional: deixa a barra fixa no topo */
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center; /* Garante que os links de texto e o botão fiquem na mesma linha */
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+  display: inline-block; /* Ajuda no alinhamento de clique */
+}
+
+.nav-links a:hover {
+  color: #4CAF50; /* Um feedback visual ao passar o mouse */
+}
+
+.btn-nav {
+  background: #4CAF50;
+  color: #fff !important; /* Força a cor branca mesmo sendo link */
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-nav:hover {
+  background: #388E3C;
+  transform: scale(1.05);
+}
+
+/* HERO */
+.hero{
+display:flex;
+align-items:center;
+gap:40px;
+padding:60px;
+}
+
+.hero img{
+width:500px;
+border-radius:20px;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:36px;
+margin-bottom:15px;
+}
+
+.hero-text p{
+color:#555;
+}
+
+/* SECTIONS */
+.section{
+padding:40px 60px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.card{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+flex:1;
+min-width:250px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* SIM / NAO */
+.grid-3{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.tag{
+padding:20px;
+border-radius:15px;
+background:#fff;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+flex:1;
+min-width:250px;
+}
+
+.sim{
+border-left:5px solid #4CAF50;
+}
+
+.nao{
+border-left:5px solid #e53935;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero img{
+width:100%;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="navbar">
+<div class="logo">EcoByte</div>
+
+<nav class="nav-links">
+<a href="index.html">HOME</a>
+<a href="sobre.html">SOBRE</a>
+<a href="#">COMO FUNCIONA</a>
+<a href="reclamar.html">RECLAMAR</a>
+<a href="login.html">LOGIN</a>
+<a href="agendar.html" class="btn-nav">AGENDAR COLETA</a>
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<img src="/ecobyte_profissional/assets/Como funciona.png" alt="">
+
+<div class="hero-text">
+<h1>Como Funciona: O caminho simples para descartar</h1>
+<p>Desde o agendamento até a certificação, tudo de forma prática e segura.</p>
+</div>
+</section>
+
+<!-- PASSOS -->
+
+<section class="section">
+<h2>ETAPAS</h2>
+
+<div class="cards">
+<div class="card">📅 Agendar coleta</div>
+<div class="card">📦 Preparar itens</div>
+<div class="card">🚚 Coleta no local</div>
+</div>
+</section>
+
+<!-- O QUE COLETAMOS -->
+
+<section class="section">
+<h2>O QUE COLETAMOS</h2>
+
+<div class="grid-3">
+<div class="tag sim">✔ Celulares e eletrônicos</div>
+<div class="tag sim">✔ Lâmpadas</div>
+<div class="tag nao">✖ Produtos químicos</div>
+</div>
+</section>
+
+<!-- RASTREAMENTO -->
+
+<section class="section">
+<h2>RASTREAMENTO E CERTIFICAÇÃO</h2>
+
+<div class="cards">
+<div class="card">📍 Rastreamento em tempo real</div>
+<div class="card">📄 Emissão de certificado</div>
+</div>
+</section>
+
+<!-- SEGURANÇA -->
+
+<section class="section">
+<h2>SEGURANÇA</h2>
+
+<div class="cards">
+<div class="card">🔐 Criptografia de dados</div>
+<div class="card">🧹 Exclusão certificada</div>
+</div>
+</section>
+
+</body>
+</html>

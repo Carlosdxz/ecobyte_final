@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Coleta - EcoByte</title>
+    
+    <!-- Link da Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* RESET BÁSICO */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #eef3f2;
+            min-height: 100vh;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #fff;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2e7d32;
+        }
+
+        /* CONTAINER PRINCIPAL */
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px;
+            gap: 60px; /* Aumentei um pouco o espaço entre imagem e form */
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* IMAGEM ILUSTRATIVA */
+        .img-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .img-container img {
+            width: 100%;
+            max-width: 550px; /* Controla o tamanho máximo da ilustração */
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* BOX DO FORMULÁRIO */
+        .form-box {
+            background: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .form-box h2 {
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        /* INPUTS E SELECT */
+        input, select {
+            width: 100%;
+            padding: 14px;
+            margin: 12px 0;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #4CAF50;
+        }
+
+        /* BOTÃO */
+        .btn {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 30px;
+            background: #4CAF50;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #45a049;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+
+        /* RESPONSIVO */
+        @media(max-width: 900px) {
+            .container {
+                flex-direction: column;
+                padding: 40px 20px;
+                gap: 30px;
+            }
+
+            .img-container img {
+                max-width: 100%;
+            }
+
+            .navbar {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">EcoByte</div>
+    </header>
+
+    <main class="container">
+        
+        <!-- A IMAGEM AGORA COM O LINK CORRETO -->
+        <div class="img-container">
+            <img src="assets/agendar.png" alt="Ilustração EcoByte Agendar Coleta">
+        </div>
+
+        <div class="form-box">
+            <h2>Agendar Coleta</h2>
+
+            <input type="text" placeholder="Nome completo">
+            <input type="text" placeholder="Endereço">
+            <input type="date">
+
+            <select>
+                <option value="" disabled selected>Tipo de resíduo</option>
+                <option>Celular</option>
+                <option>Notebook</option>
+                <option>Bateria</option>
+                <option>Outros</option>
+            </select>
+
+            <button class="btn">Agendar coleta</button>
+        </div>
+
+    </main>
+
+</body>
+</html>
